@@ -6,9 +6,9 @@
    viewBox="0 0 503.99797 305.35211"
    version="1.1"
    id="svg847"
-   sodipodi:docname="Figure_3.svg"
+   sodipodi:docname="Figure_4.svg"
    inkscape:version="1.3 (0e150ed, 2023-07-21)"
-   inkscape:export-filename="Figure_3.jpg"
+   inkscape:export-filename="Figure_4.png"
    inkscape:export-xdpi="300"
    inkscape:export-ydpi="300"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
@@ -25,13 +25,13 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="pt"
-     inkscape:zoom="0.70710678"
-     inkscape:cx="504.16713"
-     inkscape:cy="313.95541"
-     inkscape:window-width="1920"
-     inkscape:window-height="1027"
-     inkscape:window-x="1512"
-     inkscape:window-y="25"
+     inkscape:zoom="0.97358852"
+     inkscape:cx="370.7932"
+     inkscape:cy="238.80725"
+     inkscape:window-width="1512"
+     inkscape:window-height="844"
+     inkscape:window-x="0"
+     inkscape:window-y="38"
      inkscape:window-maximized="0"
      inkscape:current-layer="svg847" />
   <defs
@@ -233,7 +233,10 @@
   </defs>
   <g
      id="g1"
-     transform="scale(0.89767204)">
+     transform="scale(0.89767204)"
+     inkscape:export-filename="Figure_4.jpg"
+     inkscape:export-xdpi="300"
+     inkscape:export-ydpi="300">
     <rect
        width="100%"
        height="100%"
@@ -5220,7 +5223,7 @@
          style="font-size:11.2px;font-family:Arial;fill:#1a1a1a"
          textLength="85.769997"
          lengthAdjust="spacingAndGlyphs"
-         id="text779">Real Zymbiomics</text>
+         id="text779">Real ZymoBIOMICS</text>
     </g>
     <g
        clip-path="url(#cpMC4wMHw1NjYuOTN8MC4wMHwzNDAuMTY=)"
@@ -5553,7 +5556,7 @@
          style="font-size:14px;font-family:Arial"
          textLength="65.349998"
          lengthAdjust="spacingAndGlyphs"
-         id="text821">F1 - Score</text>
+         id="text821">F1-Score</text>
       <rect
          x="461.82999"
          y="11.62"
